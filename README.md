@@ -48,6 +48,9 @@ Soy **Tecnólogo en Análisis y Desarrollo de Software** y **Técnico en Sistema
 
 ## 📌 Proyectos Destacados
 
+### 💈 [AppSalon_PHP_MVC_JS_SASS](https://github.com/haroltapias599-star/AppSalon_PHP_MVC_JS_SASS)
+Sistema Full Stack para la gestión y reserva interactiva de citas en salón de belleza / barbería con **PHP 8 (POO, MVC y Active Record)**, **API JSON propia consumida con Fetch API (`async/await`)**, confirmación de cuentas y recuperación de contraseña por token vía **PHPMailer**, alertas con **SweetAlert2**, buscador administrativo con consultas `JOIN` en **MySQL** y **CRUD de servicios**.
+
 ### 🏠 [BienesRaicesMVC](https://github.com/haroltapias599-star/BienesRaicesMVC)
 Aplicación web completa para la venta y administración de bienes raíces construida desde cero con **PHP 8 (POO, Arquitectura MVC y Active Record)**, **MySQL**, panel administrativo autenticado, procesamiento de imágenes con **Intervention Image**, envío de correos con **PHPMailer** y compilación de **SASS + WebP** mediante **Gulp**.
 
