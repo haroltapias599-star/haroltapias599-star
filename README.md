@@ -4,7 +4,7 @@
 
 ### Tecnólogo en Análisis y Desarrollo de Software | Desarrollador Web & Soporte de Infraestructura TI
 
-📍 Cartagena, Colombia &nbsp;•&nbsp; 🌐 [Portafolio Web](https://haroltapias599-star.github.io) &nbsp;•&nbsp; ✉️ [hd.tapiasrada@gmail.com](mailto:hd.tapiasrada@gmail.com)
+📍 Cartagena, Colombia &nbsp;•&nbsp; 🌐 [haroltapias.tech](https://haroltapias.tech) &nbsp;•&nbsp; ✉️ [hd.tapiasrada@gmail.com](mailto:hd.tapiasrada@gmail.com)
 
 </div>
 
